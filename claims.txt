@@ -1,0 +1,36 @@
+# Functions in open pull requests (claims). Generated 2026-12-13 08:44 UTC from 4 open pull requests.
+# A claim lasts while its pull request is open; tools/contrib/task.py treats one with no update for 7 days as stale.
+# address    pr     author                 last update
+0x00404660  #1342  davurphy               2026-12-13
+0x004f2d40  #1342  davurphy               2026-12-13
+0x005ddd60  #1342  davurphy               2026-12-13
+0x006053a0  #1342  davurphy               2026-12-13
+0x0061f3a0  #1342  davurphy               2026-12-13
+0x0063d2f0  #1342  davurphy               2026-12-13
+0x00645160  #1342  davurphy               2026-12-13
+0x006470b0  #1342  davurphy               2026-12-13
+0x0064b6b0  #1342  davurphy               2026-12-13
+0x0064c6b0  #1342  davurphy               2026-12-13
+0x0065d6a0  #1342  davurphy               2026-12-13
+0x006634d0  #1342  davurphy               2026-12-13
+0x00669430  #1342  davurphy               2026-12-13
+0x007249f0  #1059  davurphy               2026-12-11
+0x00725130  #1059  davurphy               2026-12-11
+0x00725e40  #1059  davurphy               2026-12-11
+0x00726c20  #1059  davurphy               2026-12-11
+0x00728c90  #1059  davurphy               2026-12-11
+0x0073d6b0  #1059  davurphy               2026-12-11
+0x007ad950  #1059  davurphy               2026-12-11
+0x007adcf0  #1059  davurphy               2026-12-11
+0x007f6a60  #1059  davurphy               2026-12-11
+0x008b9400  #1059  davurphy               2026-12-11
+0x008c9000  #1059  davurphy               2026-12-11
+0x009cbee0  #1059  davurphy               2026-12-11
+0x009d49b0  #1059  davurphy               2026-12-11
+0x00a8d450  #1059  davurphy               2026-12-11
+0x00eed720  #1342  davurphy               2026-12-13
+0x00ef4e40  #1342  davurphy               2026-12-13
+0x00f8b2b0  #1059  davurphy               2026-12-11
+0x00f8fe60  #1059  davurphy               2026-12-11
+0x013cb370  #1305  mauselol               2026-12-11
+0x018d2310  #1304  mauselol               2026-12-12
