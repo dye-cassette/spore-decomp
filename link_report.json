@@ -1,0 +1,60 @@
+{
+ "days": {
+  "2026-12-10": {
+   "data": 10291,
+   "differs": 490,
+   "dup": 0,
+   "files": 1222,
+   "incomplete": 1614,
+   "library": 560,
+   "missing": 18267,
+   "name": 37445,
+   "nocompile": 0,
+   "sha": "7082225bf6c7368d4fd1232ae42565003f86045b",
+   "unknown": 14183,
+   "unresolved": 80746
+  },
+  "2026-12-11": {
+   "data": 5865,
+   "differs": 440,
+   "dup": 0,
+   "files": 1674,
+   "incomplete": 1560,
+   "library": 594,
+   "missing": 8065,
+   "name": 35396,
+   "nocompile": 0,
+   "sha": "47fd34adbf7f229d550bc4439c3eb90f69f489f1",
+   "unknown": 13610,
+   "unresolved": 63530
+  },
+  "2026-12-12": {
+   "data": 5867,
+   "differs": 440,
+   "dup": 0,
+   "files": 1674,
+   "incomplete": 1553,
+   "library": 594,
+   "missing": 8073,
+   "name": 35461,
+   "nocompile": 0,
+   "sha": "c62238aef3122830d3bfe9489e938f639e22fb19",
+   "unknown": 13541,
+   "unresolved": 63536
+  },
+  "2026-12-13": {
+   "data": 5866,
+   "differs": 440,
+   "dup": 0,
+   "files": 1674,
+   "incomplete": 1550,
+   "library": 594,
+   "missing": 8069,
+   "name": 35508,
+   "nocompile": 0,
+   "sha": "4cb5d8d77178e46a5758160a5429f4359311b40d",
+   "unknown": 13554,
+   "unresolved": 63591
+  }
+ }
+}
